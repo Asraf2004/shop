@@ -96,13 +96,12 @@
   <h1>Contact us</h1>
   <div class="g2">
     <!-- PRIVYZEN INTEGRATED FORM -->
-    <form class="box form" data-privyzen-consent="contact" onsubmit="event.preventDefault();document.getElementById('ok').hidden=false">
+    <form class="box form" data-privyzen-consent="contact" onsubmit="event.preventDefault()">
       <label>Name<input name="name" required></label>
       <label>Email<input type="email" name="email" required></label>
       <label>Message<textarea name="message" rows="4"></textarea></label>
       <!-- Rkshan pops-forms.js will automatically inject the compliant consent checkbox and notice link right here -->
       <button class="btn">Send</button>
-      <p id="ok" class="ok" hidden>Sent (demo, nothing transmitted).</p>
     </form>
 
     <div class="box">
